@@ -1,5 +1,7 @@
 # Corvus DOM Extension
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/rookery-labs/corvus-dom-extension/badge)](https://scorecard.dev/viewer/?uri=github.com/rookery-labs/corvus-dom-extension)
+
 Built-in WebExtension for **Corvus Browser** (GeckoSession) responsible for aggressive DOM pruning, Accessibility (A11y) tree extraction, in-memory WeakRef element mapping, and JSON-RPC 2.0 action dispatching.
 
 ## Architecture
