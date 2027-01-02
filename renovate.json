@@ -1,13 +1,24 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>rookery-labs/.github"
+    "github>rookery-labs/.github",
+    "helpers:pinGitHubActionDigests"
   ],
-  "enabledManagers": ["npm"],
+  "enabledManagers": [
+    "npm",
+    "github-actions"
+  ],
   "packageRules": [
     {
-      "matchPackageNames": ["typescript", "vitest", "happy-dom"],
-      "matchUpdateTypes": ["patch", "minor"],
+      "matchPackageNames": [
+        "typescript",
+        "vitest",
+        "happy-dom"
+      ],
+      "matchUpdateTypes": [
+        "patch",
+        "minor"
+      ],
       "automerge": true,
       "automergeType": "pr",
       "ignoreTests": false
